@@ -68,6 +68,9 @@ def api_request(method, endpoint, **kwargs):
     ):
 
         payload = kwargs.get("json", {})
+        if endpoint == "/audit-ai" or payload.get("mode") == "hybrid":
+            st.error("Hybrid auditing is disabled in the public demo.")
+            return None
 
         conversations = payload.get(
             "conversations", [payload]
@@ -433,7 +436,7 @@ elif page == "Single Audit":
 
         mode = st.selectbox(
             "Audit Mode",
-            ["rules", "hybrid"]
+            ["rules"] if os.getenv("VOICEGUARD_PUBLIC_DEMO") == "1" else ["rules", "hybrid"]
         )
 
         transcript = st.text_area(
@@ -533,7 +536,7 @@ elif page == "Batch Audit":
 
     mode = st.selectbox(
         "Processing Mode",
-        ["rules", "hybrid"]
+        ["rules"] if os.getenv("VOICEGUARD_PUBLIC_DEMO") == "1" else ["rules", "hybrid"]
     )
 
     sample = [

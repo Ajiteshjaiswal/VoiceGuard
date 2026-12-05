@@ -1,0 +1,37 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Git files
+.git/
+.gitignore
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+
+# Local database
+data/
+**/*.db
+**/*.sqlite3
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Documentation and benchmark evidence
+docs/
+
+# Windows dependency snapshot
+requirements-windows.txt
+
+# Temporary files
+*.log
+*.tmp

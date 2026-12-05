@@ -1,0 +1,181 @@
+[
+  {
+    "id": 14,
+    "call_id": "DASH_BATCH002",
+    "mode": "rules",
+    "status": "no_violation_detected",
+    "severity": "none",
+    "total_violations": 0,
+    "ai_status": null,
+    "created_at": "2026-12-04T20:10:37.454407+00:00",
+    "updated_at": "2026-12-04T20:10:37.454407+00:00",
+    "audit": {
+      "call_id": "DASH_BATCH002",
+      "total_messages": 1,
+      "agent_messages": 1,
+      "total_violations": 0,
+      "highest_severity": "none",
+      "status": "no_violation_detected",
+      "violations": [],
+      "recommended_action": "Continue monitoring."
+    }
+  },
+  {
+    "id": 13,
+    "call_id": "DASH_BATCH001",
+    "mode": "rules",
+    "status": "violation_detected",
+    "severity": "critical",
+    "total_violations": 1,
+    "ai_status": null,
+    "created_at": "2026-12-04T20:10:37.414045+00:00",
+    "updated_at": "2026-12-04T20:10:37.414045+00:00",
+    "audit": {
+      "call_id": "DASH_BATCH001",
+      "total_messages": 1,
+      "agent_messages": 1,
+      "total_violations": 1,
+      "highest_severity": "critical",
+      "status": "violation_detected",
+      "violations": [
+        {
+          "policy_id": "P001",
+          "category": "Sensitive Credential Collection",
+          "severity": "critical",
+          "message_index": 0
+        }
+      ],
+      "recommended_action": "Escalate immediately for human review."
+    }
+  },
+  {
+    "id": 11,
+    "call_id": "DEMO001",
+    "mode": "hybrid",
+    "status": "violation_detected",
+    "severity": "critical",
+    "total_violations": 1,
+    "ai_status": "completed",
+    "created_at": "2026-12-04T20:08:38.632607+00:00",
+    "updated_at": "2026-12-04T20:09:04.736362+00:00",
+    "audit": {
+      "call_id": "DEMO001",
+      "total_messages": 2,
+      "agent_messages": 1,
+      "total_violations": 1,
+      "highest_severity": "critical",
+      "status": "violation_detected",
+      "violations": [
+        {
+          "policy_id": "P001",
+          "category": "Sensitive Credential Collection",
+          "severity": "critical",
+          "message_index": 1
+        }
+      ],
+      "recommended_action": "Escalate immediately for human review.",
+      "ai_status": "completed",
+      "rule_violations": 0,
+      "ai_added_violations": 1,
+      "audit_mode": "hybrid"
+    }
+  },
+  {
+    "id": 10,
+    "call_id": "DEMO001",
+    "mode": "rules",
+    "status": "no_violation_detected",
+    "severity": "none",
+    "total_violations": 0,
+    "ai_status": null,
+    "created_at": "2026-12-04T20:07:10.402909+00:00",
+    "updated_at": "2026-12-04T20:07:10.402909+00:00",
+    "audit": {
+      "call_id": "DEMO001",
+      "total_messages": 2,
+      "agent_messages": 1,
+      "total_violations": 0,
+      "highest_severity": "none",
+      "status": "no_violation_detected",
+      "violations": [],
+      "recommended_action": "Continue monitoring."
+    }
+  },
+  {
+    "id": 9,
+    "call_id": "DEMO001",
+    "mode": "rules",
+    "status": "violation_detected",
+    "severity": "critical",
+    "total_violations": 1,
+    "ai_status": null,
+    "created_at": "2026-12-04T20:05:58.046158+00:00",
+    "updated_at": "2026-12-04T20:05:58.046158+00:00",
+    "audit": {
+      "call_id": "DEMO001",
+      "total_messages": 2,
+      "agent_messages": 1,
+      "total_violations": 1,
+      "highest_severity": "critical",
+      "status": "violation_detected",
+      "violations": [
+        {
+          "policy_id": "P001",
+          "category": "Sensitive Credential Collection",
+          "severity": "critical",
+          "message_index": 1
+        }
+      ],
+      "recommended_action": "Escalate immediately for human review."
+    }
+  },
+  {
+    "id": 8,
+    "call_id": "DB002",
+    "mode": "rules",
+    "status": "no_violation_detected",
+    "severity": "none",
+    "total_violations": 0,
+    "ai_status": null,
+    "created_at": "2026-12-04T19:43:36.338881+00:00",
+    "updated_at": "2026-12-04T19:43:36.338881+00:00",
+    "audit": {
+      "call_id": "DB002",
+      "total_messages": 1,
+      "agent_messages": 1,
+      "total_violations": 0,
+      "highest_severity": "none",
+      "status": "no_violation_detected",
+      "violations": [],
+      "recommended_action": "Continue monitoring."
+    }
+  },
+  {
+    "id": 1,
+    "call_id": "DB001",
+    "mode": "rules",
+    "status": "violation_detected",
+    "severity": "critical",
+    "total_violations": 1,
+    "ai_status": null,
+    "created_at": "2026-12-04T19:36:36.624634+00:00",
+    "updated_at": "2026-12-04T19:40:20.435828+00:00",
+    "audit": {
+      "call_id": "DB001",
+      "total_messages": 2,
+      "agent_messages": 1,
+      "total_violations": 1,
+      "highest_severity": "critical",
+      "status": "violation_detected",
+      "violations": [
+        {
+          "policy_id": "P001",
+          "category": "Sensitive Credential Collection",
+          "severity": "critical",
+          "message_index": 1
+        }
+      ],
+      "recommended_action": "Escalate immediately for human review."
+    }
+  }
+]

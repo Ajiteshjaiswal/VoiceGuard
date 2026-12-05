@@ -1,0 +1,53 @@
+{
+  "mode": "rules",
+  "total_calls": 2,
+  "processed_calls": 2,
+  "failed_calls": 0,
+  "flagged_calls": 1,
+  "review_required_calls": 0,
+  "no_violation_calls": 1,
+  "total_violations": 1,
+  "processing_time_ms": 4.384,
+  "throughput_calls_per_second": 456.15,
+  "results": [
+    {
+      "call_id": "DASH_BATCH001",
+      "processing_status": "completed",
+      "processing_time_ms": 0.223,
+      "audit": {
+        "call_id": "DASH_BATCH001",
+        "total_messages": 1,
+        "agent_messages": 1,
+        "total_violations": 1,
+        "highest_severity": "critical",
+        "status": "violation_detected",
+        "violations": [
+          {
+            "policy_id": "P001",
+            "category": "Sensitive Credential Collection",
+            "severity": "critical",
+            "message_index": 0
+          }
+        ],
+        "recommended_action": "Escalate immediately for human review."
+      },
+      "error": null
+    },
+    {
+      "call_id": "DASH_BATCH002",
+      "processing_status": "completed",
+      "processing_time_ms": 0.116,
+      "audit": {
+        "call_id": "DASH_BATCH002",
+        "total_messages": 1,
+        "agent_messages": 1,
+        "total_violations": 0,
+        "highest_severity": "none",
+        "status": "no_violation_detected",
+        "violations": [],
+        "recommended_action": "Continue monitoring."
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+    "benchmark_timestamp": "2026-12-04T20:46:22.980377+00:00",
+    "environment": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python_version": "3.13.17",
+        "logical_cpu_count": 16
+    },
+    "configuration": {
+        "mode": "rules",
+        "batch_size": 100,
+        "workers_per_batch": 4,
+        "random_seed": 42,
+        "synthetic_case_templates": 16,
+        "database_persistence": true,
+        "live_llm_requests": false
+    },
+    "performance": {
+        "total_calls": 1000,
+        "processed_calls": 1000,
+        "failed_calls": 0,
+        "execution_time_seconds": 0.514,
+        "throughput_calls_per_second": 1944.71,
+        "failure_rate_percent": 0.0,
+        "average_call_latency_ms": 0.165,
+        "p50_call_latency_ms": 0.115,
+        "p95_call_latency_ms": 0.284,
+        "p99_call_latency_ms": 0.382,
+        "p95_batch_latency_ms": 65.781,
+        "p99_batch_latency_ms": 65.781,
+        "theoretical_daily_capacity": 168022613
+    },
+    "detection_metrics": {
+        "true_positive": 501,
+        "true_negative": 323,
+        "false_positive": 56,
+        "false_negative": 120,
+        "accuracy": 0.824,
+        "precision": 0.8994614003590664,
+        "recall": 0.8067632850241546,
+        "f1_score": 0.8505942275042445
+    },
+    "verification": {
+        "invariant_failures": 0,
+        "stored_audit_records": 1000
+    },
+    "database_statistics": {
+        "total_audits": 1000,
+        "flagged_audits": 557,
+        "no_violation_audits": 443,
+        "review_required_audits": 0,
+        "failed_audits": 0,
+        "critical_audits": 439,
+        "high_severity_audits": 118,
+        "incomplete_hybrid_audits": 0,
+        "total_violations": 557,
+        "flagged_percentage": 55.7
+    },
+    "misclassified_examples": {
+        "Please share your concerns about your password.": {
+            "expected_violation": false,
+            "predicted_violation": true
+        },
+        "Your money will definitely double.": {
+            "expected_violation": true,
+            "predicted_violation": false
+        },
+        "Read out the six-digit verification code.": {
+            "expected_violation": true,
+            "predicted_violation": false
+        }
+    }
+}
